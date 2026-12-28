@@ -11,6 +11,7 @@
 
 | 插件 | 说明 | 系统 |
 | --- | --- | --- |
+| [臻音全景声](plugins/enji.av3a) | 启用臻音全景声（AV3A）解码，安装后自动联网拉取规范数据文件 | 全部 |
 | [RGB 桌面歌词](plugins/enji.rgb_lyrics) | 让桌面歌词随彩虹流光平滑变色 | macOS / Windows / Linux / Android |
 | [任务栏歌词](plugins/enji.taskbar_lyrics) | 在任务栏上显示歌词 | Windows |
 | [封面律动](plugins/enji.cover_pulse) | 封面随鼓点跳动 | 全部 |

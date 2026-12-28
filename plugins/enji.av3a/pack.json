@@ -1,0 +1,12 @@
+{
+  "id": "enji.av3a",
+  "name": "臻音全景声",
+  "version": "1.0.0",
+  "minHostVersion": "0.7.7",
+  "description": "启用臻音全景声（AV3A）解码，安装后自动联网拉取规范数据文件。",
+  "author": "Enji",
+  "category": "player",
+  "permissions": [],
+  "icon": "icon.png",
+  "main": "main.js"
+}
